@@ -1,5 +1,6 @@
 const fs = require("node:fs");
 const path = require("node:path");
+const { execFileSync } = require("node:child_process");
 
 const rootDir = path.resolve(__dirname, "..");
 const postsDir = path.join(rootDir, "content", "posts");
@@ -509,10 +510,19 @@ ${posts
 }
 
 function renderSitemap(posts) {
-  const urls = ["/", "/catalogo.html", ...posts.map((post) => post.url)];
+  const entries = posts.map((post) => {
+    let lastmod = post.date;
+    try {
+      const committed = execFileSync("git", ["log", "-1", "--format=%cs", "--", `content/posts/${post.file}`], { cwd: rootDir, encoding: "utf8", stdio: ["ignore", "pipe", "ignore"] }).trim();
+      if (/^\d{4}-\d{2}-\d{2}$/.test(committed) && committed > lastmod) lastmod = committed;
+    } catch { /* Exported source without Git: retain the known publication date. */ }
+    return { url: post.url, lastmod };
+  });
+  const latest = entries.map((entry) => entry.lastmod).sort().at(-1);
+  const urls = [{ url: "/", lastmod: latest }, { url: "/catalogo.html", lastmod: latest }, ...entries];
   return `<?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-${urls.map((url) => `<url><loc>${site.url}${url}</loc></url>`).join("\n")}
+${urls.map(({ url, lastmod }) => `<url><loc>${site.url}${url}</loc>${lastmod ? `<lastmod>${escapeHtml(lastmod)}</lastmod>` : ""}</url>`).join("\n")}
 </urlset>`;
 }
 
