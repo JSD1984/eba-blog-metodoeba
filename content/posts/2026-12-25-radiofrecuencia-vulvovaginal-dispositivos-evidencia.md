@@ -13,6 +13,8 @@ status: "published"
 cover: "/assets/hero-ai-blog.png"
 ---
 
+> **Nota editorial, 28-12-2026:** se corrige la anterior clasificación de la RF como consolidada. La revisión clínica especializada de esta comparativa sigue pendiente; no debe utilizarse como protocolo terapéutico.
+
 ## Contexto clínico
 
 El síndrome genitourinario de la menopausia (SGM) —denominación unificada que engloba la antigua atrofia vulvovaginal— afecta al 40–60 % de las mujeres posmenopáusicas. Sus síntomas incluyen sequedad vaginal, dispareunia, ardor, urgencia miccional e incremento del pH vaginal. A diferencia de los sofocos, no remite espontáneamente y tiende a progresar sin tratamiento.
@@ -48,7 +50,7 @@ Un estudio prospectivo sin grupo control con RF bipolar/monopolar de temperatura
 
 ## Evidencia en incontinencia de esfuerzo
 
-Abdelaziz et al. (*Neurourology and Urodynamics*, 2023) [5] evaluaron una sesión única de RF fraccionada con microagujas (Morpheus8V) en 20 mujeres con incontinencia de esfuerzo o mixta coexistente con SGM. A los 6 meses, todos los parámetros medidos —frecuencia, urgencia, nocturia, incontinencia de urgencia y de esfuerzo— mejoraron. La muestra pequeña (n = 20) impide extrapolaciones, pero documenta seguridad y tolerabilidad de la modalidad fraccionada en esta indicación.
+Abdelaziz et al. (*Neurourology and Urodynamics*, 2023) [5] evaluaron una sesión única de RF fraccionada con microagujas (Morpheus8V) en 20 mujeres con incontinencia de esfuerzo o mixta coexistente con SGM. A los 6 meses, todos los parámetros medidos —frecuencia, urgencia, nocturia, incontinencia de urgencia y de esfuerzo— mejoraron. La muestra pequeña (n = 20) impide extrapolaciones, y no permite establecer la seguridad general ni detectar con fiabilidad eventos adversos infrecuentes de esta modalidad.
 
 ## Protocolos habituales
 
@@ -60,13 +62,13 @@ Los efectos adversos reportados en ensayos son leves y transitorios: molestias i
 
 ## Recomendación práctica: tres niveles de certeza
 
-**Consolidado:** Uso razonable en SGM leve-moderado en pacientes que rechazan o no toleran el estrógeno vaginal, con información clara sobre expectativas realistas —mejoría en VHI y pH, no equiparable al efecto citológico del estrógeno— y seguimiento estructurado.
+**No consolidado para RF:** los estudios citados no justifican presentar la radiofrecuencia vaginal como tratamiento estándar del SGM, ni como sustituto equivalente del estrógeno vaginal. La negativa o intolerancia a un tratamiento no demuestra por sí misma la eficacia o seguridad de una alternativa.
 
 **Prometedor:** Laxitud vaginal sintomática postparto o posmenopáusica; incontinencia de esfuerzo leve con SGM coexistente. Los datos son favorables pero provienen de series pequeñas o ensayos con limitaciones metodológicas que impiden recomendación formal.
 
 **Experimental:** Equiparar el efecto biológico de la RF al del estrógeno en términos de trofismo epitelial; extender resultados de un tipo de dispositivo a otro; establecer protocolos de mantenimiento a largo plazo basados en la evidencia disponible.
 
-La selección de paciente, el consentimiento informado que incluya limitaciones de evidencia, y el seguimiento estructurado con instrumentos validados son condiciones irrenunciables antes de incorporar estas técnicas en la práctica habitual.
+La selección de pacientes, el consentimiento y el seguimiento no sustituyen la evidencia de eficacia y seguridad. La decisión corresponde a profesionales competentes conforme a las recomendaciones vigentes y la indicación del dispositivo; esta comparativa no recomienda su incorporación rutinaria.
 
 ## Referencias
 

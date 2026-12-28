@@ -13,6 +13,8 @@ status: "published"
 cover: "/assets/hero-ai-blog.png"
 ---
 
+> **Estado editorial, 28-12-2026:** revisión clínica especializada pendiente. Este resumen no sustituye los algoritmos oficiales enlazados, la formación acreditada ni el protocolo de emergencias del centro. Ante una emergencia real, activar el 112.
+
 ## Indicaciones y alcance
 
 La desaparición de una corona, una lima o un componente ortodóncico durante el tratamiento exige detener la intervención y localizar el objeto. No debe interpretarse automáticamente como deglución: la aspiración bronquial puede producir síntomas discretos o inicialmente ausentes. La prioridad es distinguir una obstrucción respiratoria potencialmente mortal de una vía aérea estable y, después, determinar si el objeto está en el aparato respiratorio o digestivo.
